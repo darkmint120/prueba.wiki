@@ -2,5 +2,4 @@ Welcome to the prueba wiki!
 
 
 Prueba de imagen:
-![](https://imgur.com/0Fn947O)
-![](https://imgur.com/a/KRxfWHn)
+![](https://github.com/darkmint120/prueba/blob/master/imagenes/1.png)
